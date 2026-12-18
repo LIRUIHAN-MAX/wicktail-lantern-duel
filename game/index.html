@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; connect-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Wicktail · 灯尾夜局</title>
+  <link rel="icon" href="art/seal.svg">
+  <link rel="stylesheet" href="style/market.css">
+  <link rel="stylesheet" href="style/table.css">
+  <link rel="stylesheet" href="style/duel.css">
+  <link rel="stylesheet" href="style/motion.css">
+  <script defer src="src/lantern-duel.js"></script>
+  <script defer src="src/rival.js"></script>
+  <script defer src="src/card-art.js"></script>
+  <script defer src="src/market-and-table.js"></script>
+  <script defer src="src/rules-and-records.js"></script>
+  <script defer src="src/sound.js"></script>
+  <script defer src="src/motion.js"></script>
+  <script defer src="src/match-controller.js"></script>
+  <script defer src="src/keyboard-and-drag.js"></script>
+</head>
+<body>
+  <main id="stage" aria-label="Wicktail">
+    <div id="scene"></div>
+    <div id="overlay"></div>
+    <div id="effects" aria-hidden="true"></div>
+  </main>
+  <p id="announce" role="status" aria-live="polite" class="sr"></p>
+  <noscript>Enable JavaScript to play Wicktail. 请启用 JavaScript。</noscript>
+</body>
+</html>

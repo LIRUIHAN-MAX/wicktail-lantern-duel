@@ -1,0 +1,62 @@
+@font-face{font-family:Festival;src:url(../fonts/cinzel-decorative-900.woff2);font-weight:900}
+@font-face{font-family:Cinzel;src:url(../fonts/cinzel-900.woff2);font-weight:900}
+@font-face{font-family:Cinzel;src:url(../fonts/cinzel-700.woff2);font-weight:700}
+@font-face{font-family:Ink;src:url(../fonts/lora-700.woff2);font-weight:700}
+@font-face{font-family:Labels;src:url(../fonts/alegreya-sans-700.woff2);font-weight:700}
+@font-face{font-family:Labels;src:url(../fonts/alegreya-sans-800.woff2);font-weight:800}
+:root{--paper:#fff0cd;--gold:#ffd482;--charcoal:#061b23;--red:#8e2c20;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#051019;color:var(--paper);overflow:hidden;font:700 24px Labels,'Microsoft YaHei',sans-serif}
+button{border:0;padding:0;background:none;color:inherit;font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid white;outline-offset:4px}
+#stage{position:absolute;top:50%;left:50%;width:1280px;height:800px;transform:translate(-50%,-50%) scale(var(--fit));overflow:hidden;user-select:none;isolation:isolate}
+.panel{position:absolute;inset:0;background:center/100% 100% no-repeat}
+svg{width:1em;display:block;overflow:visible;flex-shrink:0}
+.defs{position:absolute;width:0;height:0}
+.poster{background-image:linear-gradient(90deg,#01131e44,transparent 52%),url(../art/market.png)}
+.crest,.accent,.options,.action,.sub,.lights,.result,.hidden-hand,.hand,.controls,.clash,.power,.next small{display:flex;align-items:center;justify-content:center}
+.wordmark{width:610px;text-align:center}
+.poster .wordmark{position:absolute;left:10px;top:122px}
+.crest{gap:12px;color:#ffcb6b;filter:drop-shadow(0 3px 3px #07141f)}
+.crest .fan{width:102px}
+.crest .glint{width:14px}
+.crest i{width:93px;height:2px;background:linear-gradient(90deg,transparent,#dda15b,transparent)}
+.lettering{position:relative;margin:-5px 0 -5px;font:900 99px/1.35 Festival,serif;letter-spacing:-4px;text-transform:capitalize;transform:scaleX(.96);background:linear-gradient(#fffcd7 24%,#ffe7aa 47%,#ffbf56 73%,#e07224 90%);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #792907) drop-shadow(0 5px 6px #02121dda)}
+.lettering{-webkit-text-stroke:.9px #ffda86}
+.lettering:first-letter{font-size:1.18em}
+.accent{color:#ffc763;gap:12px;text-shadow:0 2px 4px #100c15}
+.accent .branch{width:72px}
+.accent .branch:last-child{transform:scaleX(-1)}
+.accent span{letter-spacing:.34em;padding-left:.34em;font:bold 31px/1.3 KaiTi,STKaiti,'Noto Serif SC',serif}
+.slogan{font:700 20px Cinzel,serif;color:#ffe8b9;letter-spacing:3.8px;margin:18px 0 0;text-shadow:0 3px 6px #000}
+.options{flex-direction:column;gap:20px}
+.poster .options{position:absolute;left:10px;top:494px;width:610px}
+.action{position:relative;width:300px;aspect-ratio:310/84;isolation:isolate;color:#461e10;filter:drop-shadow(0 5px 0 #3f1610) drop-shadow(0 8px 8px #040d1a9c);transition:filter .18s,transform .18s}
+.action .buttonplate{z-index:-1;position:absolute;inset:0;width:100%}
+.action span{display:flex;align-items:center;gap:10px;font:900 31px/1 Cinzel,serif;text-shadow:0 1px #ffdd8a}
+.action:hover,.sub:hover,.controls button:hover{filter:brightness(1.17);transform:translateY(-2px)}
+.action:active{transform:translateY(3px)}
+.sub{font:700 23px Labels,sans-serif;gap:11px;text-shadow:0 2px 5px #000;filter:drop-shadow(0 2px 3px #000);padding:5px 12px}
+.sub svg{color:var(--gold)}
+.victory{background-image:linear-gradient(90deg,#030d191c,transparent 48%),url(../art/fireworks.png)}
+.defeat{background-image:url(../art/rainfall.png)}
+.outcontent{position:absolute;left:22px;top:81px;width:486px}
+.outcome .wordmark{width:100%}
+.outcome .crest .fan{width:74px}
+.outcome .lettering{font-family:Cinzel;font-size:94px;letter-spacing:-4.5px;margin:1px -8px -3px;text-transform:uppercase;transform:scaleX(.93)}
+.outcome .lettering:first-letter{font-size:1em}
+.defeat .lettering{font-size:105px;background-image:linear-gradient(#fff 27%,#c8edfe 49%,#86baee 80%);filter:drop-shadow(0 3px 0 #20355f) drop-shadow(0 5px 4px #0008)}
+.defeat .lettering{-webkit-text-stroke-color:#ceebff}
+.defeat .accent,.defeat .crest{color:#a6d3f9}
+.outcome .accent span{font-size:26px}
+.result{position:relative;gap:32px;margin:48px 0 50px;text-align:center}
+.tally{width:135px}
+.tally span{font:700 20px Cinzel,serif;letter-spacing:2.2px;text-transform:uppercase}
+.tally strong{display:block;font:700 78px/1.13 Ink,serif;color:#ffda7b;text-shadow:0 3px 4px #050f1b}
+.result i{width:34px;height:4px;background:#eec67b;border-radius:50%;margin-top:-11px}
+.lamp{width:30px;color:#8b9b8e}
+.bright{color:#ffcf64;filter:drop-shadow(0 0 5px #ff7b1b9c)}
+.lights{gap:5px}
+.tally .lights{margin-top:8px}
+.outcome .action span{font-size:26px}
+.defeat .tally:first-child strong,.victory .tally:last-child strong{color:#d0e5ef}

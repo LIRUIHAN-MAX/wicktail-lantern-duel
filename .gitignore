@@ -1,0 +1,13 @@
+/out/
+/dist/
+/release/
+/transcripts/
+*.jsonl
+*.tar.gz
+*.bundle
+*.log
+*.zip
+.env*
+node_modules/
+Thumbs.db
+.DS_Store

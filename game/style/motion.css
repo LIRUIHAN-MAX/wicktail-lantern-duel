@@ -1,0 +1,17 @@
+.pocket.lifting{opacity:.35}
+.dragged{--w:151px;position:absolute;transform:translate(-50%,-50%) rotate(-6deg);filter:drop-shadow(0 18px 19px #0008)}
+.can-drop .lead{filter:drop-shadow(0 0 15px #a0f9e6)}
+.gift{position:absolute;top:0;left:0;width:34px;filter:drop-shadow(0 0 14px #ff9d29)}
+.waiting-for-reveal .callout,.waiting-for-reveal .heat{visibility:hidden}
+.waiting-for-reveal .won .face{box-shadow:0 6px 10px #0107089c,0 2px #d79e4c}
+.waiting-for-reveal .won .power{background:#113c3e;box-shadow:0 3px 5px #04151b93}
+.spark{position:absolute;display:block;aspect-ratio:1;border-radius:10% 55%;box-shadow:0 0 10px 2px}
+@keyframes breathe{0%,100%{filter:brightness(1) drop-shadow(0 0 4px #eb872944)}50%{filter:brightness(1.18) drop-shadow(0 0 11px #fc9e4273)}}
+@keyframes settle{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:none}}
+@keyframes shine{0%,100%{opacity:.91}57%{opacity:1;filter:drop-shadow(0 0 3px #ffcb4c)}}
+#stage[data-motion=full] .dialog{animation:settle .16s ease-out}
+#stage[data-motion=full] .crest>.glint{animation:breathe 2.2s infinite}
+#stage[data-motion=full] .heat{animation:shine 1.8s ease-in-out infinite}
+#stage[data-motion=full] .favor>span{animation:breathe 3s ease-in-out infinite}
+#stage[data-motion=full] .action:enabled,#stage[data-motion=full] .deck{transition:transform .17s ease,filter .17s ease}
+#stage[data-motion=reduced] *,#stage[data-motion=reduced] *:before{transition:none;animation:none}
